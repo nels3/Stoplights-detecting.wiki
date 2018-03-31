@@ -30,6 +30,13 @@ Problemy:
 - jak mamy dwa kontury takie same (czyli prawa i lewa strona) to więcej problemu z odrzuceniem linii powtarzającej się (w fitline wystarczy porównać vx/vy).
 - dostajemy punkty nie linię, więc obróbka wiąże się najpierw z obliczeniem linii (która może być łamaną w 7 miejscach przykładowo).
 
+Wyniki:
+![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh1.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh2.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh3.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh4.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh5.jpg)
+
 Zalety:
 - widać dobrze że linia skręca i jak szybko.
 - widać punkty leżące bezpośrednio na linii, nie ma sprawy z takim łamaniem jak na fitline.
