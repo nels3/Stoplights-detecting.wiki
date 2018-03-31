@@ -1,10 +1,11 @@
 Testowanie funkcji approxPolyPD i FitLine
 
 Tutaj przedstawiam porównanie działania tych funkcji na tym samym zdjęciu bez dużych obróbek.
-
-![](https://github.com/nels3/sel_od/tree/master/31.03/try1.jpg)
-![](https://github.com/nels3/sel_od/tree/master/31.03/try2.jpg)
-![](https://github.com/nels3/sel_od/tree/master/31.03/try3.jpg)
+Na approxpoly zaznaczone punkty zwracane przez funkcje na żółto, a czerwono zwracana linia.
+ 
+![](https://github.com/nels3/sel_od/blob/master/31.03/try1.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/try2.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/try3.jpg)
 
 Funkcja FitLine dopasowuje do danego konturu linię która będzie minimalizacją danej funkcji (np sumy odległości punktów na konturze od prostej itp). W odpowiedzi dostajemy wektor tej linii (vx i vy) a także jeden punkt na linii (x i y). Z tego możemy łatwo znaleźć gdzie ta linia jest. 
 Problemy:
@@ -14,8 +15,8 @@ Zalety:
 - bardzo szybko dostajemy nachylenie linii -> szybko można znaleźć poziome i pionowe
 
 Tutaj zaznaczyłam punkty które nam zwraca fitline:
-![](https://github.com/nels3/sel_od/tree/master/31.03/punkty_w_fitline.jpg)
-![](https://github.com/nels3/sel_od/tree/master/31.03/punkty_w_fitline2.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/punkty_w_fitline.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/punkty_w_fitline2.jpg)
 
 
 Funcja approxPolyPD bierze kontur i idzie nim wzdłuż linii aż punkt odchyli na konturze odchyli się od linii o daną wartość (zadaną przez nas). Wtedy stawia kolejny punkt. I tak dalej. Dzięki temu możemy łatwiej odnaleźć jak linia skręca. Czyli funkcja zwraca nam punkty przypisane do konturu.
@@ -29,7 +30,13 @@ Zalety:
 Do tej pory więcej pracowałam z fitline (próbowałam z nią zrobić coś sensownego).
 Otrzymałam takie rzeczy:
 
-![](https://github.com/nels3/sel_od/tree/master/31.03/best_of_fitline.jpg)
-![](https://github.com/nels3/sel_od/tree/master/31.03/best_of_fitline2.jpg)
-![](https://github.com/nels3/sel_od/tree/master/31.03/best_of_fitline3.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/best_of_fitline.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/best_of_fitline2.jpg)
+![](https://github.com/nels3/sel_od/blob/master/31.03/best_of_fitline3.jpg)
+
+A tutaj widoczne punkty:
+![](https://github.com/nels3/sel_od/blob/master/31.03/zwracane_punkty_fitline.jpg)
+
+Próbowałam też zrobić dzielenie obrazu na części i na nich stosowanie fitline. Efekty były czasem zadowalające ale częściej coś typu:
+![](https://github.com/nels3/sel_od/blob/master/31.03/fitline_proba_madrze1.jpg)
 
