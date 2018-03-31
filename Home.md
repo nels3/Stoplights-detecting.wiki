@@ -1,4 +1,6 @@
-Testowanie funkcji approxPolyPD i FitLine
+### Testowanie funkcji approxPolyPD i FitLine### 
+
+W comparision.cpp jest kod działający z funkcjami "fitline" i "approxPolyPD" a w fitline_best.cpp moja implementacja "fitline", gdzie pracowałam mocno nad samą tą funkcją. 
 
 Tutaj przedstawiam porównanie działania tych funkcji na tym samym zdjęciu bez dużych obróbek.
 Na approxpoly zaznaczone punkty zwracane przez funkcje na żółto, a czerwono zwracana linia.
