@@ -25,11 +25,6 @@ Tutaj zaznaczyłam punkty które nam zwraca fitline:
 
 ## Funkcja approxPolyPD
 Funcja approxPolyPD bierze kontur i idzie nim wzdłuż linii aż punkt odchyli na konturze odchyli się od linii o daną wartość (zadaną przez nas). Wtedy stawia kolejny punkt. I tak dalej. Dzięki temu możemy łatwiej odnaleźć jak linia skręca. Czyli funkcja zwraca nam punkty przypisane do konturu.
-
-Problemy:
-- jak mamy dwa kontury takie same (czyli prawa i lewa strona) to więcej problemu z odrzuceniem linii powtarzającej się (w fitline wystarczy porównać vx/vy).
-- dostajemy punkty nie linię, więc obróbka wiąże się najpierw z obliczeniem linii (która może być łamaną w 7 miejscach przykładowo).
-
 Wyniki:
 ![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh1.jpg)
 ![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh2.jpg)
@@ -37,12 +32,17 @@ Wyniki:
 ![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh4.jpg)
 ![](https://github.com/nels3/sel_od/blob/master/31.03/z_thresh5.jpg)
 
+Problemy:
+- dostajemy punkty nie linię, więc obróbka wiąże się najpierw z obliczeniem linii (która może być łamaną w 7 miejscach przykładowo) <- ale to ogolnie dobrze dla nas :)
+
 Zalety:
 - widać dobrze że linia skręca i jak szybko.
 - widać punkty leżące bezpośrednio na linii, nie ma sprawy z takim łamaniem jak na fitline.
 
 
-Do tej pory więcej pracowałam z fitline (próbowałam z nią zrobić coś sensownego).
+
+## Próba wykorzystania jak najlepszego fitline
+Tutaj efekty mojej pracy nad fitline (próbowałam z nią zrobić coś sensownego).
 Otrzymałam takie rzeczy:
 
 ![](https://github.com/nels3/sel_od/blob/master/31.03/best_of_fitline.jpg)
