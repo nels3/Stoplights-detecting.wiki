@@ -1,0 +1,1 @@
+W tym repozytorium znajdują się pliki wykorzystywane przy testowaniu różnych możliwości biblioteki OpenCV dla projektu samochodu autonomicznego Selfie.
