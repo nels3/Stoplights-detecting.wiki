@@ -1,5 +1,5 @@
 ## Pierwsza implementacja znajdowania sygnalizacji świetlnej. 
-# Pomysł:
+### Pomysł:
 1. Bierzemy obraz i wyciągamy z niego czerwoną barwę. 
 2. Rozmywamy go.
 3. Stosujemy HoughCircle (patrz niżej)
@@ -9,7 +9,7 @@
 7. Wyciągamy z niego zieloną barwę
 8. Sprawdzamy kiedy HoughCircle znajdzie okrąg -> START.
 
-# Uwagi:
+### Uwagi:
 ad 0 Mamy światła RED-GREEN nie RED-YELLOW-GREEN.
 
 ad 1 Przy wyciąganiu podajemy zakres barwy czerwonej. Jeszcze będę przeprowadzać testy na różnych "odcieniach" czerwonego, typu nasłoneczniony czy przyciemniony.
@@ -36,7 +36,7 @@ ad 7 to samo co w ad 1
 
 ad 8 Tutaj sprawdzamy tylko małą część obrazu, co jest fajne (chyba, że coś na początku źle wyhaczyło z czerwonym oczywiście). Na razie szukam zielonego okręgu na kolejnych klatkach. Myślę, że zamiast tego lepiej sprawdzać czy nie zmieniła się drastycznie liczba zielonych pikseli na obrazku. To powinno działać szybciej niż HoughCircle (a chcemy szybko wiedzieć że jest zielone światło) i być bardziej niezawodne.
 
-# To do:
+### To do:
 Zmiana wykrywania zielonego światła
 -> Wtedy można bardziej dopracować (zmiejszyć) prostokąt do ROI, bo Hough Circle potrzebuje większego obszaru wokół okręgu by go znaleźć.
 Więcej testów w różnych warunkach (by znaleźć dobry zakres czerwonej barwy) (oraz ad 1 i ad 7).
@@ -48,6 +48,6 @@ Wady:
 Testy czy nie wyłapuje innych dziwnych rzeczy. A Hough Circle ma do tego skłonności, szczególnie jeśli manewrujemy param2.
 
 
-Przykładowe obrazki z działania programu:
+### Przykładowe obrazki z działania programu:
 ![](https://github.com/nels3/sel_od/blob/master/street_lights.jpg)
 Największy obrazek to gdy skanujemy cały obraz. Zaznaczone jest na nim kółko, które program wyłapał. Pod nim prostokąt tworzący ROI. Po lewej na górze klatka gdy nie ma światła zielonego zapalonego (widzimy małą część pikseli wykrytych przy detekcji zielonego) i poniżej gdy jest zapalone (tutaj dużo zielonych pikseli).
