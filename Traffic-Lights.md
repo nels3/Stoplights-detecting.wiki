@@ -7,7 +7,7 @@
 5. Tworzymy prostokąt na podstawie znalezionego czerwonego okręgu tak by obejmował poniższą część sygnalizatora
 6. Z następnych klatek bierzemy tylko ROI ograniczony przez prostokąt z punktu 5
 7. Wyciągamy z niego zieloną barwę
-8. Sprawdzamy kiedy HoughCircle znajdzie okrąg -> START.
+8. Sprawdzamy kiedy HoughCircle znajdzie okrąg -> START. (patrz niżej)
 
 ### Uwagi:
 ad 0 Mamy światła RED-GREEN nie RED-YELLOW-GREEN.
@@ -35,6 +35,7 @@ ad 5 Prostokąt tworzący ROI implementujemy jako znajdujący się troszkę niż
 ad 7 to samo co w ad 1
 
 ad 8 Tutaj sprawdzamy tylko małą część obrazu, co jest fajne (chyba, że coś na początku źle wyhaczyło z czerwonym oczywiście). Na razie szukam zielonego okręgu na kolejnych klatkach. Myślę, że zamiast tego lepiej sprawdzać czy nie zmieniła się drastycznie liczba zielonych pikseli na obrazku. To powinno działać szybciej niż HoughCircle (a chcemy szybko wiedzieć że jest zielone światło) i być bardziej niezawodne.
+Do sprawdzenia void cv::findNonZero (InputArray src, OutputArray idx)
 
 ### To do:
 Zmiana wykrywania zielonego światła
