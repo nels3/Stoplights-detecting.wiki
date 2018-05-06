@@ -39,7 +39,7 @@ Do sprawdzenia void cv::findNonZero (InputArray src, OutputArray idx)
 
 ### To do:
 Zmiana wykrywania zielonego światła
--> Wtedy można bardziej dopracować (zmiejszyć) prostokąt do ROI, bo Hough Circle potrzebuje większego obszaru wokół okręgu by go znaleźć.
+-> Wtedy można bardziej dopracować (zmniejszyć) prostokąt do ROI, bo Hough Circle potrzebuje większego obszaru wokół okręgu by go znaleźć.
 Więcej testów w różnych warunkach (by znaleźć dobry zakres czerwonej barwy) (oraz ad 1 i ad 7).
 
 Nadzieje:
