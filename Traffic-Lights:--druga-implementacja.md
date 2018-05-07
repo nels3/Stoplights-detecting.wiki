@@ -11,7 +11,8 @@
 9a. Sprawdzamy kiedy na tym obszarze pojawi się duża zmiana liczby zielonych pikseli
 9b. Sprawdzamy kiedy HoughCircle znajdzie okrąg w tym obszarze
 
-Kod znajduje się w trafficlight_second.cpp
+Kod znajduje się w trafficlight_second.cpp.
+W plikach: trafficlight_odroid.cpp i light_odroid.cpp kod testowany na odroidzie. Jeszcze w fazie developmentu.
 
 ### Uwagi:
 ad 0 Mamy światła RED-GREEN nie RED-YELLOW-GREEN.
