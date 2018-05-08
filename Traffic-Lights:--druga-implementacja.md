@@ -1,4 +1,5 @@
 ## Druga implementacja znajdowania sygnalizacji świetlnej. 
+edit. To do: Nowa wersja z robieniem ROI na początku w danym miejscu gdzie spodziewamy się sygnalizatora. 
 ### Pomysł:
 1. Pobieramy obraz i znajdujemy na nim największy czarny obszar
 2. Tworzymy z czarnego obszaru prostokąt i na jego podstawie tworzymy ROI
@@ -13,6 +14,7 @@
 
 Kod znajduje się w trafficlight_second.cpp.
 W plikach: trafficlight_odroid.cpp i light_odroid.cpp kod testowany na odroidzie. Jeszcze w fazie developmentu.
+W fazie testów każda część algorytmu.
 
 ### Uwagi:
 ad 0 Mamy światła RED-GREEN nie RED-YELLOW-GREEN.
