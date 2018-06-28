@@ -77,32 +77,32 @@ Image with black contour and the rectangle from this area.
 
 ROI where the stop lights are. We are searching there for red circle.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/4.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/4.jpg)
 
 Images shows the preparation of searching for red circle. 
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/5.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/5.jpg)
 
 ROI with the area where we look for green light. In the upper photo there isn't green light and in the down photo there is green light.
 
 ### Second testing photo
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/6.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/6.jpg)
 
 Input frame.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/7.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/7.jpg)
 
 Image with black contour and the rectangle from this area.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/8.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/8.jpg)
 
 ROI where the stop lights are. We are searching there for red circle.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/9.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/9.jpg)
 
 Images shows the preparation of searching for red circle. 
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/10.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/10.jpg)
 
 ROI with the area where we look for green light. In the upper photo there isn't green light and in the down photo there is green light.
