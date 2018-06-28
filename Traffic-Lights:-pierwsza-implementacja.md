@@ -50,5 +50,5 @@ Testy czy nie wyłapuje innych dziwnych rzeczy. A Hough Circle ma do tego skłon
 
 
 ### Przykładowe obrazki z działania programu:
-![](https://github.com/nels3/sel_od/blob/master/street_lights.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/street_lights.jpg)
 Największy obrazek to gdy skanujemy cały obraz. Zaznaczone jest na nim kółko, które program wyłapał. Pod nim prostokąt tworzący ROI. Po lewej na górze klatka gdy nie ma światła zielonego zapalonego (widzimy małą część pikseli wykrytych przy detekcji zielonego) i poniżej gdy jest zapalone (tutaj dużo zielonych pikseli).
