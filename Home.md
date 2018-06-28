@@ -1,1 +1,1 @@
-W tym repozytorium znajdują się pliki wykorzystywane przy testowaniu różnych możliwości biblioteki OpenCV dla projektu samochodu autonomicznego Selfie.
+In this repository there are some function that detects stoplights and change of their color. There are basic wiki page in English and two in Polish (with better description).
