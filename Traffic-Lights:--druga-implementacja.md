@@ -63,44 +63,44 @@ Testy czy nie wyłapuje innych dziwnych rzeczy. A Hough Circle ma do tego skłon
 
 ### Pierwsze zdjęcie testowe
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/2.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/2.jpg)
 
 Wczytywany obrazek
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/1.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/1.jpg)
 
 Obrazek z wyłapanym czarnym obszarem i utworzonym prostokątem
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/3.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/3.jpg)
 
 Obszar ROI gdzie jest sygnalizator. Tutaj szukamy czerwonego kółka.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/4.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/4.jpg)
 
 Obrazki pokazujące jak wygląda czerwone światło sygnalizatora i wykryty okrąg.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/5.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/5.jpg)
 
 ROI z obszarem, w którym szukamy zielonego światła. Na górze gdy tego światła nie ma a na dole gdy to światło jest.
 
 ### Drugie zdjęcie testowe
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/6.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/6.jpg)
 
 Wczytywany obrazek
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/7.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/7.jpg)
 
 Obrazek z wyłapanym czarnym obszarem i utworzonym prostokątem
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/8.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/8.jpg)
 
 Obszar ROI gdzie jest sygnalizator. Tutaj szukamy czerwonego kółka.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/9.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/9.jpg)
 
 Obrazki pokazujące jak wygląda czerwone światło sygnalizatora i wykryty okrąg.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/10.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/10.jpg)
 
 ROI z obszarem, w którym szukamy zielonego światła. Na górze gdy tego światła nie ma a na dole gdy to światło jest.
