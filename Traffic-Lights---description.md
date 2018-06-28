@@ -65,15 +65,15 @@ Test if the algorithm doesn't get any stupid things from frame. It is possible w
 
 ### First testing photo
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/2.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/2.jpg)
 
 Input frame.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/1.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/1.jpg)
 
 Image with black contour and the rectangle from this area.
 
-![](https://github.com/nels3/sel_od/blob/master/06.05/3.jpg)
+![](https://github.com/nels3/Stoplights-detecting/blob/master/image/3.jpg)
 
 ROI where the stop lights are. We are searching there for red circle.
 
