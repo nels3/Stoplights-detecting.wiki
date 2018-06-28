@@ -1,1 +1,1 @@
-In this repository there are some function that detects stoplights and change of their color. There are basic wiki page in English and two in Polish (with better description).
+In this repository there are function that detects stoplights and change of their color. There are one basic Wiki page in English and two in Polish (with better description).
